@@ -17,7 +17,7 @@ El objetivo de esta demo, es mostrar las principales cualidades de OpenShift, pa
 
 Antes de comenzar a realizar la demo, se deben contar con lo siguiente:
 
-- [Entorno de OCP](/entorno-de-ocp).
+- [Entorno de OCP](entorno-de-ocp).
 - Acceso al repo (preferiblemente uno alterno).
 - Acceso a la VPN en caso de que la demo se haga de forma remota, o acceso a la red corporativa en caso de que se haga en las instalaciones de Red Hat.
 - Acceso a una terminal en la que funcione el comando `curl`.
